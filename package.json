@@ -44,8 +44,9 @@
       "import": "./dist/vue.esm.js"
     },
     "./svelte": {
-      "types": "./dist/svelte.d.ts",
-      "import": "./dist/svelte.esm.js"
+      "types": "./dist/svelte/index.d.ts",
+      "svelte": "./dist/svelte/index.js",
+      "import": "./dist/svelte/index.js"
     },
     "./vanilla": {
       "types": "./dist/vanilla.d.ts",
@@ -78,17 +79,14 @@
       "limit": "2 KB"
     },
     {
-      "path": "dist/svelte.esm.js",
-      "limit": "2 KB"
-    },
-    {
       "path": "dist/vanilla.esm.js",
       "limit": "3 KB"
     }
   ],
   "devDependencies": {
     "@size-limit/preset-small-lib": "^12.1.0",
-    "@sveltejs/vite-plugin-svelte": "^5.0.0",
+    "@sveltejs/package": "^2.5.8",
+    "@sveltejs/vite-plugin-svelte": "^7.2.0",
     "@types/node": "^20.0.0",
     "@types/react": "^19.0.8",
     "@types/react-dom": "^19.0.3",

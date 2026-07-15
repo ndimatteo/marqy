@@ -22,3 +22,5 @@ build
 # dev
 todo.md
 .claude
+
+.svelte-kit
