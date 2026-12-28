@@ -41,8 +41,11 @@ export class MarqyElement extends HTMLElement {
   }
 
   connectedCallback() {
-    this._slotHTML = this.innerHTML
-    this._render()
+    // only on first connect, a moved element already holds the rendered markup
+    if (!this._inner) {
+      this._slotHTML = this.innerHTML
+      this._render()
+    }
     this._observeResize()
   }
 
